@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "smart_node_predictor"
+version = "1.0.0"
+name = "Smart Node Predictor"
+tagline = "Context-aware shader node suggestions, macros, and batch PBR material setup"
+maintainer = "Animatau"
+type = "add-on"
+
+website = "https://github.com/animatau/smart-node-predictor"
+tags = ["Node", "Material", "Shader"]
+
+blender_version_min = "4.0.0"
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
